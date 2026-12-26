@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Nack34 contribution graph: 97 contributions, Nov 26 – Dec 26, 2026">
+<defs>
+<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</linearGradient>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}</style>
+</defs>
+<rect width="1200" height="420" rx="12" fill="#0b1020"/>
+<text x="600.0" y="44" text-anchor="middle" font-size="24" font-weight="600" fill="#a78bfa">Nack34's Contribution Graph</text>
+<text x="600.0" y="70" text-anchor="middle" font-size="14" fill="#a78bfa" fill-opacity="0.7">97 contributions · Nov 26 – Dec 26, 2026</text>
+<line x1="72" y1="356.0" x2="1164" y2="356.0" stroke="#a78bfa" stroke-opacity="0.35" stroke-dasharray="0"/>
+<text x="60" y="360.0" text-anchor="end" font-size="12" fill="#a78bfa">0</text>
+<line x1="72" y1="290.0" x2="1164" y2="290.0" stroke="#a78bfa" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+<text x="60" y="294.0" text-anchor="end" font-size="12" fill="#a78bfa">10</text>
+<line x1="72" y1="224.0" x2="1164" y2="224.0" stroke="#a78bfa" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+<text x="60" y="228.0" text-anchor="end" font-size="12" fill="#a78bfa">20</text>
+<line x1="72" y1="158.0" x2="1164" y2="158.0" stroke="#a78bfa" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+<text x="60" y="162.0" text-anchor="end" font-size="12" fill="#a78bfa">30</text>
+<line x1="72" y1="92.0" x2="1164" y2="92.0" stroke="#a78bfa" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+<text x="60" y="96.0" text-anchor="end" font-size="12" fill="#a78bfa">40</text>
+<text x="72.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">26</text>
+<text x="108.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">27</text>
+<text x="144.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">28</text>
+<text x="181.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">29</text>
+<text x="217.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">30</text>
+<text x="254.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">1</text>
+<text x="290.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">2</text>
+<text x="326.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">3</text>
+<text x="363.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">4</text>
+<text x="399.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">5</text>
+<text x="436.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">6</text>
+<text x="472.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">7</text>
+<text x="508.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">8</text>
+<text x="545.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">9</text>
+<text x="581.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">10</text>
+<text x="618.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">11</text>
+<text x="654.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">12</text>
+<text x="690.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">13</text>
+<text x="727.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">14</text>
+<text x="763.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">15</text>
+<text x="800.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">16</text>
+<text x="836.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">17</text>
+<text x="872.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">18</text>
+<text x="909.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">19</text>
+<text x="945.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">20</text>
+<text x="982.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">21</text>
+<text x="1018.4" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">22</text>
+<text x="1054.8" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">23</text>
+<text x="1091.2" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">24</text>
+<text x="1127.6" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">25</text>
+<text x="1164.0" y="378" text-anchor="middle" font-size="12" fill="#a78bfa">26</text>
+<text x="618.0" y="406" text-anchor="middle" font-size="13" fill="#a78bfa" fill-opacity="0.7">Days</text>
+<text transform="translate(22 224.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#a78bfa" fill-opacity="0.7">Contributions</text>
+<path d="M72.0,336.2 L108.4,342.8 L144.8,336.2 L181.2,349.4 L217.6,356.0 L254.0,329.6 L290.4,342.8 L326.8,356.0 L363.2,336.2 L399.6,349.4 L436.0,349.4 L472.4,349.4 L508.8,177.8 L545.2,303.2 L581.6,356.0 L618.0,356.0 L654.4,356.0 L690.8,349.4 L727.2,349.4 L763.6,356.0 L800.0,342.8 L836.4,349.4 L872.8,349.4 L909.2,349.4 L945.6,349.4 L982.0,349.4 L1018.4,356.0 L1054.8,356.0 L1091.2,356.0 L1127.6,349.4 L1164.0,151.4 L1164.0,356.0 L72.0,356.0 Z" fill="url(#fill)"/>
+<path d="M72.0,336.2 L108.4,342.8 L144.8,336.2 L181.2,349.4 L217.6,356.0 L254.0,329.6 L290.4,342.8 L326.8,356.0 L363.2,336.2 L399.6,349.4 L436.0,349.4 L472.4,349.4 L508.8,177.8 L545.2,303.2 L581.6,356.0 L618.0,356.0 L654.4,356.0 L690.8,349.4 L727.2,349.4 L763.6,356.0 L800.0,342.8 L836.4,349.4 L872.8,349.4 L909.2,349.4 L945.6,349.4 L982.0,349.4 L1018.4,356.0 L1054.8,356.0 L1091.2,356.0 L1127.6,349.4 L1164.0,151.4" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.0" cy="336.2" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Nov 26: 3 contributions</title></circle>
+<circle cx="108.4" cy="342.8" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Nov 27: 2 contributions</title></circle>
+<circle cx="144.8" cy="336.2" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Nov 28: 3 contributions</title></circle>
+<circle cx="181.2" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Nov 29: 1 contribution</title></circle>
+<circle cx="217.6" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Nov 30: 0 contributions</title></circle>
+<circle cx="254.0" cy="329.6" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 01: 4 contributions</title></circle>
+<circle cx="290.4" cy="342.8" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 02: 2 contributions</title></circle>
+<circle cx="326.8" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 03: 0 contributions</title></circle>
+<circle cx="363.2" cy="336.2" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 04: 3 contributions</title></circle>
+<circle cx="399.6" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 05: 1 contribution</title></circle>
+<circle cx="436.0" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 06: 1 contribution</title></circle>
+<circle cx="472.4" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 07: 1 contribution</title></circle>
+<circle cx="508.8" cy="177.8" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 08: 27 contributions</title></circle>
+<circle cx="545.2" cy="303.2" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 09: 8 contributions</title></circle>
+<circle cx="581.6" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 10: 0 contributions</title></circle>
+<circle cx="618.0" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 11: 0 contributions</title></circle>
+<circle cx="654.4" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 12: 0 contributions</title></circle>
+<circle cx="690.8" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 13: 1 contribution</title></circle>
+<circle cx="727.2" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 14: 1 contribution</title></circle>
+<circle cx="763.6" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 15: 0 contributions</title></circle>
+<circle cx="800.0" cy="342.8" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 16: 2 contributions</title></circle>
+<circle cx="836.4" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 17: 1 contribution</title></circle>
+<circle cx="872.8" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 18: 1 contribution</title></circle>
+<circle cx="909.2" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 19: 1 contribution</title></circle>
+<circle cx="945.6" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 20: 1 contribution</title></circle>
+<circle cx="982.0" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 21: 1 contribution</title></circle>
+<circle cx="1018.4" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 22: 0 contributions</title></circle>
+<circle cx="1054.8" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 23: 0 contributions</title></circle>
+<circle cx="1091.2" cy="356.0" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 24: 0 contributions</title></circle>
+<circle cx="1127.6" cy="349.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 25: 1 contribution</title></circle>
+<circle cx="1164.0" cy="151.4" r="4" fill="#f8fafc" stroke="#22d3ee" stroke-width="1.5"><title>Dec 26: 31 contributions</title></circle>
+</svg>
